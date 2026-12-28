@@ -1,0 +1,11 @@
+ZZORIN - Fabric, Minecraft 1.21.1
+
+JAK ZROBIĆ PLIK .JAR (bez instalowania programów)
+1. Załóż konto na github.com i utwórz nowe repozytorium.
+2. Rozpakuj ZIP. "Add file > Upload files": przeciągnij zawartość folderu (nie sam ZIP).
+3. "Add file > Create new file", nazwa: .github/workflows/build.yml
+   Wklej zawartość pliku build.yml.kopia.txt i zapisz (pomiń, jeśli plik już jest).
+4. Zakładka "Actions": po zielonym znaczku wejdź w przebieg i pobierz "Zzorin-jar".
+5. Rozpakuj. Plik zzorin-1.0.0.jar wrzuć do folderu mods razem z Fabric API.
+
+Czerwony krzyżyk? Skopiuj komunikat błędu i wyślij go do poprawki.
